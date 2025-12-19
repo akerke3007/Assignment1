@@ -28,7 +28,6 @@ public class Main {
             System.out.println("Athlete 2 age: " + athlete2.getAge());
             System.out.println("Club name: " + club.getClubName());
             System.out.println("City: " + club.getCity());
-            System.out.println("SETTTTTT " + athlete1.getAge());
             System.out.println("Athlete 1 age: " + athlete1.getAge());
             System.out.println("Athlete 2 age: " + athlete2.getAge());
         }
